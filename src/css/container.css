@@ -1,1 +1,28 @@
+.container {
+  width: 100%;
+  max-width: 375px;
+  margin-right: auto;
+  margin-left: auto;
+}
 
+.section {
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+@media (min-width: 768px) and (max-width: 1439px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1440px;
+  }
+
+  .section {
+    padding-top: 112px;
+    padding-bottom: 112px;
+  }
+}
