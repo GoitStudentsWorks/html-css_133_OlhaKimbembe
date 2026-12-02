@@ -1,0 +1,45 @@
+.testimonials {
+  padding: 64px 20px;
+}
+.testimonials-title {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.2;
+  letter-spacing: -1px;
+  text-align: center;
+}
+.testimonials-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.testimonials-card {
+  display: flex;
+  flex-direction: column;
+
+  padding: 32px;
+  width: 335px;
+  height: 280px;
+
+  border: 1px solid #000;
+  box-sizing: border-box;
+}
+.testimonials-text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+.testimonials-author {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  font-size: 16px;
+}
+.testimonials-author::before {
+  content: '';
+  display: block;
+  width: 20px;
+  height: 1px;
+  background-color: black;
+}
