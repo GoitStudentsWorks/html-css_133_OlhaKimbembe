@@ -1,1 +1,83 @@
-<section></section>
+<section
+  id="contacts-form"
+  class="contacts-form section"
+  aria-labelledby="contacts-form-title"
+>
+  <div class="contacts-form_container container">
+    <div class="contacts-form_content">
+      <h2 class="contacts-form_title" id="contacts-form-title">
+        Bring Your Vision to Life
+      </h2>
+      <p class="contacts-form_description">
+        You're in the right place. Share your thoughts with us, and we'll
+        collaborate to make your concept a reality.
+      </p>
+
+      <form class="contacts-form_form" action="#" method="post">
+        <div class="contacts-form_field">
+          <label class="contacts-form_label" for="contacts-name">Name*</label>
+          <input
+            class="contacts-form_input"
+            id="contacts-name"
+            name="name"
+            type="text"
+            placeholder="Your name"
+            minlength="5"
+            maxlength="64"
+            required
+            aria-describedby="contacts-name-error"
+          />
+          <span class="contacts-form_error" id="contacts-name-error">
+            Please enter a name with at least 5 characters.
+          </span>
+        </div>
+
+        <div class="contacts-form_field">
+          <label class="contacts-form_label" for="contacts-email">Email*</label>
+          <input
+            class="contacts-form_input"
+            id="contacts-email"
+            name="email"
+            type="email"
+            placeholder="Your email"
+            pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
+            required
+            aria-describedby="contacts-email-error"
+          />
+          <span class="contacts-form_error" id="contacts-email-error">
+            Please enter a valid email address.
+          </span>
+        </div>
+
+        <div class="contacts-form_field">
+          <label class="contacts-form_label" for="contacts-message">
+            Describe Your Vision
+          </label>
+          <textarea
+            class="contacts-form_input contacts-form_textarea"
+            id="contacts-message"
+            name="message"
+            maxlength="500"
+            placeholder="Tell us about the concept you're imagining. What's the story? What feeling should it evoke? The more details, the better we can understand your unique style."
+          ></textarea>
+        </div>
+
+        <button class="contacts-form_button" type="submit">
+          Start the Conversation
+        </button>
+      </form>
+    </div>
+
+    <img
+      class="contacts-form_image"
+      src="./img/contacts_form/placeholderimage.jpg"
+      srcset="
+        ./img/contacts_form/placeholderimage.jpg    1x,
+        ./img/contacts_form/placeholderimage@2x.jpg 2x
+      "
+      alt="Fashion sketches, fabric swatches and measuring tape on a work table"
+      width="616"
+      height="734"
+    />
+  </div>
+</section>

@@ -1,0 +1,119 @@
+.contacts-form_title {
+  margin-bottom: 24px;
+}
+
+.contacts-form_description {
+  margin-bottom: 32px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.contacts-form_form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contacts-form_field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contacts-form_label {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.contacts-form_input {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 12px;
+  border: 1px solid #000;
+  border-radius: 0;
+  background-color: #fff;
+  color: #000;
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.contacts-form_input::placeholder {
+  color: rgba(0, 0, 0, 0.6);
+  opacity: 1;
+}
+
+.contacts-form_input:focus {
+  border: 1px solid #aaa;
+  outline: none;
+}
+
+.contacts-form_input:valid:not(:placeholder-shown) {
+  border-color: #000;
+}
+
+.contacts-form_input:invalid:not(:placeholder-shown) {
+  border-color: #c40000;
+}
+
+.contacts-form_error {
+  display: none;
+  color: #c40000;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.contacts-form_input:invalid:not(:placeholder-shown) + .contacts-form_error {
+  display: block;
+}
+
+.contacts-form_textarea {
+  min-height: 180px;
+  resize: vertical;
+}
+
+.contacts-form_button {
+  min-height: 48px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 0;
+  background-color: #000;
+  color: #fff;
+  font-size: 16px;
+  line-height: 1.5;
+  cursor: pointer;
+  transition:
+    background-color 200ms ease,
+    color 200ms ease,
+    border-color 200ms ease;
+}
+
+.contacts-form_button:hover:not(:disabled),
+.contacts-form_button:focus-visible:not(:disabled) {
+  border: 1px solid #000;
+  background-color: #fff;
+  color: #000;
+}
+
+.contacts-form_button:focus-visible:not(:disabled) {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}
+
+.contacts-form_button:active:not(:disabled) {
+  background-color: #aaa;
+  color: #000;
+}
+
+.contacts-form_button:disabled {
+  background-color: #aaa;
+  color: #fff;
+  cursor: not-allowed;
+}
+
+.contacts-form_image {
+  width: 100%;
+  aspect-ratio: 335 / 566;
+  margin-top: 40px;
+  object-fit: cover;
+}
