@@ -1,0 +1,28 @@
+.priciples-title {
+  margin-bottom: 24px;
+  text-align: start;
+}
+.principles-desc {
+  margin-bottom: 32px;
+}
+.principles-list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-bottom: 40px;
+}
+
+.principles-item {
+}
+.principles-item-title {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.4;
+  margin-bottom: 16px;
+}
+.principles-item-desc {
+}
+.principles-img {
+  width: 100%;
+  height: auto;
+}
