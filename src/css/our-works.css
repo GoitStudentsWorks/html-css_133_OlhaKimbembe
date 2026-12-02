@@ -1,0 +1,56 @@
+/* Мобильные стили секции Our Works */
+.our-works {
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+.our-works-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.our-works-title {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.2;
+  color: #000000;
+}
+
+.our-works-text {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #000000;
+}
+
+/* Галерея: 3 группы друг под другом, внутри каждой — вертикальный список с шагом 12px */
+.our-works-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.our-works-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.our-works-item {
+  width: 100%;
+}
+
+.our-works-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
