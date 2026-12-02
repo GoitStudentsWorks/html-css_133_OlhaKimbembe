@@ -21,7 +21,7 @@
 }
 
 .hero-btn:hover,
-.hero:focus-visible {
+.hero-btn:focus-visible {
   background-color: #fff;
   color: #000;
 }
@@ -30,13 +30,6 @@
   background: #aaa;
 }
 
-.hero-btn:disabled {
-  background: #000;
-  opacity: 0.3;
-  color: #fff;
-  border: none;
-  cursor: not-allowed;
-}
 
 @media only screen and (min-width: 768px) {
   .hero-title-text {
@@ -51,7 +44,7 @@
 
 
   .hero-btn {
-    width: 143px
+    width: 143px;
   }
 }
 
