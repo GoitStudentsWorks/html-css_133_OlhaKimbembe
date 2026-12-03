@@ -38,6 +38,7 @@
 }
 
 .process-list-subtitle {
+  font-size: 18px;
   margin-bottom: 16px;
 }
 
@@ -64,5 +65,9 @@
 
   .process-list-number {
     font-size: 48px;
+  }
+
+  .process-list-subtitle {
+    font-size: 20px;
   }
 }
