@@ -1,0 +1,86 @@
+.section {
+}
+.manifesto-section {
+}
+.manifesto-section .container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 80px;
+}
+
+@media (min-width: 1440px) {
+  .manifesto-section .container {
+    flex-direction: row;
+  }
+}
+
+.manifesto-content {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .manifesto-content {
+    max-width: 380px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: column;
+  }
+}
+
+.manifesto-title {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.2;
+  color: #000;
+}
+
+@media (min-width: 1440px) {
+  .manifesto-title {
+    font-size: 48px;
+  }
+}
+
+.manifesto-intro {
+}
+
+@media (min-width: 1440px) {
+  .manifesto-intro {
+    font-size: 18px;
+  }
+}
+
+.manifesto-details {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.manifesto-list {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: row;
+  gap: 48px;
+}
+
+.manifesto-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 24px;
+}
+.manifesto-icon {
+}
+.manifesto-subtitle {
+}
+.manifesto-text {
+}
