@@ -8,18 +8,6 @@
   text-align: center;
 }
 
-.our-works-title {
-  font-weight: 700;
-  font-size: 36px;
-  line-height: 1.2;
-}
-
-.our-works-text {
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 1.5;
-}
-
 /* Галерея: 6 карточек в одном вертикальном списке с шагом 12px */
 .our-works-list {
   display: flex;
@@ -39,4 +27,30 @@
   width: 100%;
   height: 188px;
   object-fit: cover;
+}
+
+/* Планшетная версия */
+@media screen and (min-width: 768px) {
+  .our-works-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .our-works-img {
+    height: 195px;
+  }
+}
+
+/* Десктопная версия */
+@media screen and (min-width: 1440px) {
+  .our-works-header {
+    max-width: 768px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .our-works-img {
+    height: 357px;
+  }
 }
