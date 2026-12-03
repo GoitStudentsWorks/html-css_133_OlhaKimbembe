@@ -30,6 +30,7 @@
 
 .testimonials-author {
   font-weight: 600;
+  margin-top: auto;
 }
 
 .testimonials-author::before {
@@ -44,6 +45,18 @@
 
   .testimonials-card {
     flex-basis: calc((100% - 32px) / 2);
+  }
+  .testimonials-card:nth-child(1) {
+    order: -4;
+  }
+  .testimonials-card:nth-child(4) {
+    order: -3;
+  }
+  .testimonials-card:nth-child(2) {
+    order: -2;
+  }
+  .testimonials-card:nth-child(5) {
+    order: -1;
   }
 }
 @media only screen and (min-width: 1440px) {
