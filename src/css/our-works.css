@@ -1,0 +1,51 @@
+/* Мобильные стили секции Our Works */
+.our-works-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* Галерея: 6 карточек в одном вертикальном списке с шагом 12px */
+.our-works-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.our-works-item {
+  width: 100%;
+}
+
+.our-works-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Планшетная версия */
+@media screen and (min-width: 768px) {
+  .our-works-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+}
+
+/* Десктопная версия */
+@media screen and (min-width: 1440px) {
+  .our-works-header {
+    max-width: 768px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .our-works-text {
+    font-size: 18px;
+  }
+}
