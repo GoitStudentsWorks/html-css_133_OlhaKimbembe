@@ -2,16 +2,12 @@
     padding: 0 64px;
 }
 
-.burger-menu {
-    display: inline-flex;
-
-}
 
 .header-container {
     display: flex;
     align-items: center;
     /* min-width: 320px;*/
-    /* Вирівнює лого та бургер по вертикалі по центру */
+
 
 }
 
@@ -20,7 +16,8 @@
     align-items: center;
     justify-content: center;
     flex-direction: row;
-
+    margin-top: 8px;
+    margin-bottom: 8px;
 }
 
 .logo-text {
@@ -41,7 +38,7 @@
     gap: 32px;
 }
 
-.header-nav-item {}
+
 
 .header-nav-link {
     padding: 8px 4px;
@@ -59,6 +56,8 @@
 .button-link {
     display: inline;
     margin-left: 32px;
+    margin-top: 11px;
+    margin-bottom: 11px;
 
     font-weight: 400;
     color: #fff;
@@ -79,7 +78,7 @@
     background-color: #fff;
 }
 
-/*burger icon */
+/*burger button */
 .burger-btn {
     display: flex;
     align-items: center;
@@ -90,7 +89,31 @@
     cursor: pointer;
 }
 
-@media only screen and (min-width: 1439px) {
+.burger-menu-icon {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #000;
+    border: 1px solid #000;
+    padding: 8px;
+    width: 40px;
+    height: 40px;
+    transition: 350ms ease-out;
+    transition-property: opacity border;
+}
+
+.burger-menu-icon:hover,
+.burger-menu-icon:focus {
+    opacity: 0.5;
+}
+
+
+
+/*прибираю burger button*/
+
+@media only screen and (min-width: 1440px) {
 
     .burger-btn {
         display: none;
@@ -99,7 +122,7 @@
 }
 
 @media only screen and (max-width: 767.9px) {
-    .button-link {
+    .header .button-link {
         display: none;
 
     }
@@ -116,6 +139,157 @@
 
     .button-link {
         margin-left: auto;
-        margin-right: 8px;
+        margin-right: 16px;
+    }
+}
+
+/* Mobile menu styles*/
+
+
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100dvh;
+    z-index: 999;
+    background-color: #ffffff;
+    overflow-y: auto;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateX(100%);
+    transition: transform 0.35s ease-in-out, opacity 0.35s ease-in-out, visibility 0.35s ease-in-out;
+}
+
+.mobile-menu.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateX(0);
+}
+
+.mobile-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: flex-start;
+    justify-content: space-between;
+    padding-top: 16px;
+    padding-bottom: 32px;
+}
+
+.mobile-menu .logo-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.mobile-menu .burger-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+/* Список навігації */
+.menu-wrapper {
+    width: 100%;
+    margin-top: 24px;
+}
+
+.mobile-nav-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.mobile-nav-item {
+    width: 100%;
+}
+
+.mobile-nav-link {
+    display: block;
+    /* Займає всю ширину li у мобіл */
+    width: 100%;
+    /*текст розміщаю по середині*/
+    text-align: center;
+    padding: 12px 0;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    text-decoration: none;
+    color: #000;
+    transition: 350ms ease-out;
+    transition-property: opacity;
+}
+
+.mobile-nav-link:hover,
+.mobile-nav-link:focus {
+    border: 1px solid #000;
+    opacity: 0.5;
+}
+
+/* Кнопка mobile-button-link (перенесена вниз під меню через order: 1) */
+.mobile-button-link {
+    order: 1;
+    display: block;
+    width: 100%;
+    margin-top: 32px;
+    padding: 8px 20px;
+    border: 1px solid #000;
+    color: #fff;
+    background-color: #000;
+    font-weight: 400;
+    text-align: center;
+    text-decoration: none;
+    transition: 350ms ease-out;
+    transition-property: color background-color;
+}
+
+.mobile-button-link:hover,
+.mobile-button-link:focus {
+
+    border: 1px solid #000;
+
+    color: #000;
+    background-color: #fff;
+}
+
+@media screen and (min-width: 1440px) {
+    .mobile-menu {
+        display: none;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .mobile-button-link {
+        /* Повертаємо кнопку на її місце в HTML (між лого та slose) */
+        order: 0;
+        /* Скасовує розтягування на 100% ширини */
+        width: auto;
+        /* Прибираємо верхній відступ, який був для мобільної версії */
+        margin-top: 0;
+        /* Притискає кнопку вправо, ближче до close button*/
+        margin-left: auto;
+        /* Відступ між кнопкою та іконкою хрестика  */
+        margin-right: 16px;
+    }
+
+    .mobile-nav-link:hover,
+    .mobile-nav-link:focus {
+        width: auto;
+        border: 1px solid #000;
+
+
     }
 }
