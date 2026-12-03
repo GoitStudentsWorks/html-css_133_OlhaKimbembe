@@ -25,8 +25,7 @@
 .our-works-img {
   display: block;
   width: 100%;
-  height: 188px;
-  object-fit: cover;
+  height: auto;
 }
 
 /* Планшетная версия */
@@ -35,10 +34,6 @@
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 12px;
-  }
-
-  .our-works-img {
-    height: 195px;
   }
 }
 
@@ -50,7 +45,7 @@
     margin-right: auto;
   }
 
-  .our-works-img {
-    height: 357px;
+  .our-works-text {
+    font-size: 18px;
   }
 }
