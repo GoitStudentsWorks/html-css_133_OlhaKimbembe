@@ -1,11 +1,5 @@
-.section {
-}
-.manifesto-section {
-}
 .manifesto-section .container {
   display: flex;
-  align-items: flex-start;
-  justify-content: flex-start;
   flex-direction: column;
   gap: 80px;
 }
@@ -28,27 +22,8 @@
   .manifesto-content {
     max-width: 380px;
     display: flex;
-    align-items: flex-start;
-    justify-content: flex-start;
     flex-direction: column;
   }
-}
-
-.manifesto-title {
-  font-family: 'Roboto', sans-serif;
-  font-weight: 700;
-  font-size: 36px;
-  line-height: 1.2;
-  color: #000;
-}
-
-@media (min-width: 1440px) {
-  .manifesto-title {
-    font-size: 48px;
-  }
-}
-
-.manifesto-intro {
 }
 
 @media (min-width: 1440px) {
@@ -63,24 +38,24 @@
   gap: 64px;
 }
 
+@media (min-width: 1440px) {
+  .manifesto-details {
+    max-width: 852px;
+  }
+}
+
 .manifesto-list {
   display: flex;
   align-items: flex-start;
   justify-content: flex-start;
   flex-direction: row;
-  gap: 48px;
+  gap: 64px 48px;
+  flex-wrap: wrap;
 }
 
 .manifesto-item {
   display: flex;
-  align-items: flex-start;
-  justify-content: flex-start;
   flex-direction: column;
   gap: 24px;
-}
-.manifesto-icon {
-}
-.manifesto-subtitle {
-}
-.manifesto-text {
+  width: calc((100% - 48px) / 2);
 }
