@@ -1,0 +1,61 @@
+.manifesto-section .container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+@media (min-width: 1440px) {
+  .manifesto-section .container {
+    flex-direction: row;
+  }
+}
+
+.manifesto-content {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .manifesto-content {
+    max-width: 380px;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 1440px) {
+  .manifesto-intro {
+    font-size: 18px;
+  }
+}
+
+.manifesto-details {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+@media (min-width: 1440px) {
+  .manifesto-details {
+    max-width: 852px;
+  }
+}
+
+.manifesto-list {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: row;
+  gap: 64px 48px;
+  flex-wrap: wrap;
+}
+
+.manifesto-item {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: calc((100% - 48px) / 2);
+}
