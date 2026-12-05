@@ -9,6 +9,9 @@
   margin-bottom: 16px;
 }
 
+.process-list-el:last-child {
+  margin-bottom: 0;
+}
 
 
 .process-list-number {
