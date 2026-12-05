@@ -1,1 +1,128 @@
+.footer {
+  padding: 48px 0;
+}
 
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.stitchlogo-footer {
+  display: flex;
+  align-items: center;
+  gap: 4.5px;
+  margin-bottom: 8px;
+}
+
+.iconfooter {
+  width: 48px;
+  height: 48px;
+  color: black;
+}
+
+.footerp {
+  font-family: Roboto, sans-serif;
+  font-weight: 500;
+  font-size: 37px;
+  line-height: 1.4;
+}
+
+.navigation-footer ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.navigation-footer li:hover {
+  border: 1px solid #000;
+  padding: 4px;
+  transition: border 250ms ease-out;
+}
+
+.navigation-footer li:active {
+  border: 1px solid #000;
+  padding: 4px;
+  background-color: #eeeeee;
+  transition:
+    border 250ms ease-out,
+    background-color 250ms ease-out;
+}
+
+.footersocials ul {
+  display: flex;
+  gap: 24px;
+}
+
+.footersocials svg {
+  display: block;
+  width: 32px;
+  height: 32px;
+}
+
+.footer-end {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-top: 40px;
+}
+
+.footer-line {
+  height: 1px;
+  background-color: #000;
+}
+
+.allrightsreserved {
+  margin: 0;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+@media only screen and (min-width: 768px) {
+  .navigation-footer ul {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .footersocials ul {
+    gap: 12px;
+  }
+
+  .footer-end {
+    margin-top: 80px;
+  }
+}
+
+@media only screen and (min-width: 1440px) {
+  .footer {
+    padding: 80px 0;
+  }
+
+  .footer-top {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .stitchlogo-footer {
+    gap: 2.57px;
+    margin-bottom: 0;
+  }
+
+  .iconfooter {
+    width: 27.43px;
+    height: 27.43px;
+  }
+
+  .footerp {
+    font-size: 20.57px;
+    line-height: 140%;
+  }
+
+  .footersocials svg {
+    width: 24px;
+    height: 24px;
+  }
+}
