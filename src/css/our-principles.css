@@ -18,8 +18,7 @@
     gap: 24px;
   }
 }
-.principles-item {
-}
+
 .principles-item-title {
   font-weight: 700;
   font-size: 18px;
@@ -28,7 +27,9 @@
 }
 
 .principles-img {
-  max-width: 616px;
+    width: 100%;
+      max-width: 616px;
+      height: auto;
 }
 
 @media (min-width: 1440px) {

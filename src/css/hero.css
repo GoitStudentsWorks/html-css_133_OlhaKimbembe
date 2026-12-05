@@ -18,6 +18,9 @@
   text-align: center;
   background-color: #000;
   border: 1px solid #000;
+  -webkit-tap-highlight-color: transparent;
+  transition: 250ms ease-out;
+  transition-property: background-color, color;
 }
 
 .hero-btn:hover,
@@ -27,7 +30,7 @@
 }
 
 .hero-btn:active {
-  background: #aaa;
+  background-color: #aaa;
 }
 
 

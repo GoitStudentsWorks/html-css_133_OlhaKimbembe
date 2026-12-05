@@ -62,6 +62,7 @@
     color: #fff;
     border: 1px solid #000;
     padding: 8px 20px;
+    -webkit-tap-highlight-color: transparent;
 
 
     background-color: #000;
@@ -93,8 +94,20 @@
     height: 40px;
     background-color: transparent;
     border: 1px solid #000;
+    transition: background-color 0.25s ease-in-out;
 
     cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.burger-btn:hover,
+.burger-btn:focus {
+    background-color: #000;
+
+}
+
+.burger-btn:active {
+    background-color: #444;
 }
 
 .burger-menu-icon {
@@ -109,12 +122,12 @@
     width: 24px;
     height: 24px;
     transition: 250ms ease-out;
-    transition-property: opacity border;
+    transition-property: color;
 }
 
 .burger-menu-icon:hover,
 .burger-menu-icon:focus {
-    opacity: 0.5;
+    color: #fff;
 }
 
 
