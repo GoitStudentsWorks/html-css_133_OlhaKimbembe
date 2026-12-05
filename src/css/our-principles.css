@@ -9,7 +9,10 @@
   display: flex;
   flex-direction: column;
   gap: 32px;
-  margin-bottom: 40px;
+}
+
+.principles-overlow{
+    margin-bottom: 40px;
 }
 
 @media (min-width: 768px) {
@@ -28,7 +31,7 @@
 
 .principles-img {
     width: 100%;
-      max-width: 616px;
+      max-width: 704px;
       height: auto;
 }
 
@@ -46,10 +49,12 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    margin-bottom: 0;
   }
 
   .principles-img {
-    width: 50%;
+    width: 100%;
+    max-width: 616px;
     height: auto;
   }
 }
