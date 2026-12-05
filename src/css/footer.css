@@ -36,19 +36,22 @@
   gap: 32px;
 }
 
-.navigation-footer li:hover {
-  border: 1px solid #000;
-  padding: 4px;
-  transition: border 250ms ease-out;
+.navigation-footer li {
+   border: 1px solid transparent;
+  transition:
+    border-color 250ms ease-out,
+    background-color 250ms ease-out;
 }
 
-.navigation-footer li:active {
+
+.navigation-footer li:hover,
+.navigation-footer li:focus {
   border: 1px solid #000;
-  padding: 4px;
+}
+
+
+.navigation-footer li:active {
   background-color: #eeeeee;
-  transition:
-    border 250ms ease-out,
-    background-color 250ms ease-out;
 }
 
 .footersocials ul {
