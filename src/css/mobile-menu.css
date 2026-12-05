@@ -55,11 +55,11 @@
 }
 
 .close-btn:hover,
-.close-btn:focus{
+.close-btn:focus {
     background-color: #000;
 }
 
-.close-btn:active{
+.close-btn:active {
     background-color: #444;
 }
 
@@ -127,7 +127,7 @@
     -webkit-tap-highlight-color: transparent;
 
     transition: 250ms ease-out;
-    transition-property: color background-color;
+    transition-property: color, background-color;
 }
 
 .mobile-button-link:hover,
