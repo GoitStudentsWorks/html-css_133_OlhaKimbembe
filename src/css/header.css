@@ -67,7 +67,7 @@
 
     background-color: #000;
     transition: 250ms ease-out;
-    transition-property: color background-color;
+    transition-property: color, background-color;
 }
 
 .button-link:hover,
